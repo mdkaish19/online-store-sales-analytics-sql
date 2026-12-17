@@ -8,6 +8,8 @@
 **Skills shown:** JOINs (INNER/LEFT), GROUP BY + HAVING, subqueries, CTEs,
 CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 
+##Tool Used: SQLite.
+
 ## How to run
 1. Install MySQL 8 (or use https://sqliteonline.com for zero setup).
 2. Run `01_schema_and_data.sql` to create tables and load data.
@@ -22,8 +24,18 @@ CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 
 ## Key insights (fill in after running the queries)
 - Which category earns the most revenue?
-- Which city and which customers drive sales?
 - Which category has the highest return rate?
+Solutions:
+- Top category byrevenue: Home.
+- Highest Return rates: Books.
 
-## Next steps
-Connect the output of Q3, Q13 to Power BI / Excel and add a dashboard screenshot.
+
+<img width="1919" height="901" alt="Screenshot 2026-12-17 151741" src="https://github.com/user-attachments/assets/4d3fa4a4-f50a-48b3-b9f9-16dd1ea7386e" />
+
+<img width="1918" height="917" alt="Screenshot 2026-12-17 152020" src="https://github.com/user-attachments/assets/91392de9-58ed-48f3-9b11-7edba9b8b1bf" />
+
+<img width="1919" height="914" alt="Screenshot 2026-12-17 152122" src="https://github.com/user-attachments/assets/3d5124b1-eae8-4d2b-b2d1-6fbd7b693ca8" />
+
+
+
+
