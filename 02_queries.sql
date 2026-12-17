@@ -1,10 +1,8 @@
 -- =====================================================
--- Online Store Sales Analytics: 15 SQL queries
+-- Online Store Sales Analytics:
 -- Run 01_schema_and_data.sql first.
--- Level: Beginner -> Intermediate -> Advanced
 -- =====================================================
 
--- ---------- BEGINNER: joins, filters, aggregates ----------
 
 -- Q1. Total revenue from delivered orders
 SELECT ROUND(SUM(oi.quantity * oi.unit_price), 2) AS total_revenue
