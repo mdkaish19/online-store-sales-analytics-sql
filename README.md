@@ -25,6 +25,7 @@ CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 ## Key insights (fill in after running the queries)
 - Which category earns the most revenue?
 - Which category has the highest return rate?
+
 **Solutions:**
 - Top category byrevenue: Home.
 - Highest Return rates: Books.
