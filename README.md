@@ -27,7 +27,7 @@ CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 - Which category has the highest return rate?
 
 **Solutions:**
-- Top category byrevenue: Home.
+- Top category by revenue: Home.
 - Highest Return rates: Books.
 
 
