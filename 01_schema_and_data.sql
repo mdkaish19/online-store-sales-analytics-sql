@@ -1,4 +1,4 @@
--- Online Store Sales Analytics: schema + sample data
+-- Online Store Sales Analytics:
 -- Works on MySQL 8+ (also runs on SQLite / PostgreSQL with tiny changes)
 
 DROP TABLE IF EXISTS order_items;
