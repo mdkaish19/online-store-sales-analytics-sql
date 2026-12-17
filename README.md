@@ -8,7 +8,7 @@
 **Skills shown:** JOINs (INNER/LEFT), GROUP BY + HAVING, subqueries, CTEs,
 CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 
-##Tool Used: SQLite.
+## Tool Used: SQLite.
 
 ## How to run
 1. Install MySQL 8 (or use https://sqliteonline.com for zero setup).
@@ -25,7 +25,7 @@ CASE WHEN, window functions (RANK, ROW_NUMBER, LAG, running total).
 ## Key insights (fill in after running the queries)
 - Which category earns the most revenue?
 - Which category has the highest return rate?
-Solutions:
+**Solutions:**
 - Top category byrevenue: Home.
 - Highest Return rates: Books.
 
